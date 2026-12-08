@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arpit Khatri — Software Developer</title>
+<meta name="claude:search" content="A personal developer portfolio built to look and behave like a laptop desktop: a menu bar, desktop icons, widgets and a dock open windows for about, experience, projects, skills, contact and the résumé. Visitors read a short greeting, see current frontend work and an internship, browse two projects in a browser-style window, and write a message in a mail-style window. Burgundy wallpaper with fine trace lines, ivory windows, serif headings.">
+<meta name="description" content="Arpit Khatri is a software developer at Rally · OurBus, helping migrate ourbus.com from JSP to Next.js. BCA graduate (2026). Builds developer tools and web apps with React, Next.js and Node.js.">
+<meta name="author" content="Arpit Khatri">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Arpit Khatri — Software Developer">
+<meta property="og:description" content="Software developer at Rally · OurBus. Projects: an error-reporting SDK and dashboard, and a notes and planner app.">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://portfolio-ak-xi.vercel.app/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Arpit Khatri","jobTitle":"Software Developer","worksFor":{"@type":"Organization","name":"Rally · OurBus"},"email":"mailto:arpitkhatri045@gmail.com","url":"https://portfolio-ak-xi.vercel.app/","sameAs":["https://github.com/Arpit0453"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Mewar Institute of Management"},"knowsAbout":["React.js","Next.js","Node.js","Express.js","MongoDB","JavaScript","C++"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly, short, exact — a developer's own desktop, nothing longer than two sentences.
+   IDEA: the site is a laptop desktop; every section is an app window opened from the dock or an icon.
+   PICTURE: burgundy wallpaper drawn with fine trace lines and nodes, ivory windows with traffic lights.
+   COLOUR and TYPE: burgundy wall, ivory windows, charcoal ink, one rose accent; Instrument Serif, Instrument Sans, JetBrains Mono for small labels.
+   LAYOUT: menu bar, greeting + widgets + icons on the desktop, windows centred over it, a magnifying dock; phones get full-screen sheets. */
+:root{color-scheme:light dark;--wall:light-dark(#5a1822,#26090e);--win:light-dark(#fbf8f2,#1e1a16);--side:light-dark(#f1ebe0,#17140f);--ink:light-dark(#1d1a17,#ece4d6);--soft:light-dark(#6a6157,#a99f90);--rule:light-dark(#e2d8c8,#352e27);--acc:light-dark(#8a2232,#e5838f);--accbg:light-dark(#f4e3df,#33191c);--ivory:#f7efe2}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--wall);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow:hidden}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--acc)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px;border-radius:4px}
+.mono{font:12.5px/1.4 "JetBrains Mono",ui-monospace,monospace;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;gap:.45em;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--rule);background:var(--win);color:var(--ink);font:500 15px "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}.btn:hover{border-color:var(--acc)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.wall{position:fixed;inset:0;z-index:0;pointer-events:none}
+.wall svg{width:100%;height:100%}
+.wall path{fill:none;stroke:#f7efe2;stroke-opacity:.09;stroke-width:1.2}
+.wall circle{fill:#f7efe2;fill-opacity:.22}
+.bar{position:fixed;top:0;left:0;right:0;z-index:30;height:32px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 14px;background:color-mix(in srgb,var(--win) 82%,transparent);backdrop-filter:blur(14px);font-size:14px;border-bottom:1px solid color-mix(in srgb,var(--rule) 60%,transparent)}
+.bar nav,.bar .r{display:flex;align-items:center;gap:2px}
+.bar a,.bar button{padding:4px 9px;border-radius:6px;text-decoration:none;border:0;background:none;color:inherit;font:inherit;cursor:pointer;white-space:nowrap}
+.bar a:hover{background:color-mix(in srgb,var(--acc) 14%,transparent)}
+.bar .logo{font:20px/1 "Instrument Serif",serif;color:var(--acc);padding-right:4px}
+.bar .me{font-weight:600}
+@media(max-width:820px){.bar .menu{display:none}}
+@media(max-width:480px){.bar .date{display:none}}
+</style>
+<div class="wall" aria-hidden="true">
+  <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+    <path d="M-20 640 C200 560 330 700 520 620 S880 480 1060 560 1330 640 1470 560"/>
+    <path d="M-20 680 C210 600 340 740 530 660 S890 520 1070 600 1340 680 1470 600"/>
+    <path d="M-20 720 C220 640 350 780 540 700 S900 560 1080 640 1350 720 1470 640"/>
+    <path d="M-20 760 C230 680 360 820 550 740 S910 600 1090 680 1360 760 1470 680"/>
+    <path d="M-20 260 C180 320 380 180 600 250 S980 380 1180 280 1400 200 1470 240"/>
+    <path d="M-20 300 C190 360 390 220 610 290 S990 420 1190 320 1410 240 1470 280"/>
+    <path d="M140 120 L330 120 L420 210 L700 210 L760 150 L980 150" stroke-dasharray="4 6"/>
+    <path d="M980 150 L1120 290 L1300 290" stroke-dasharray="4 6"/>
+    <circle cx="140" cy="120" r="3.5"/><circle cx="420" cy="210" r="3.5"/><circle cx="760" cy="150" r="3.5"/><circle cx="980" cy="150" r="5"/><circle cx="1300" cy="290" r="3.5"/>
+  </svg>
+</div>
+<header class="bar">
+  <nav aria-label="Main">
+    <a class="logo" href="#home" aria-label="Home">ak</a>
+    <a class="me" href="#home">Arpit Khatri</a>
+    <span class="menu"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></span>
+  </nav>
+  <div class="r"><a href="https://github.com/Arpit0453">GitHub ↗</a><a href="#resume">Résumé</a><span class="date" id="clock" aria-label="Local time"></span></div>
+</header>
+
+<style>
+.desk{position:relative;z-index:1;height:100%;overflow:auto;padding:64px max(4vw,16px) 120px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr) 110px;gap:clamp(18px,2.5vw,32px);align-content:start;max-width:1320px;margin:0 auto}
+.card{background:var(--win);border-radius:18px;box-shadow:0 1px 0 rgb(255 255 255/.4) inset,0 30px 60px -30px rgb(0 0 0/.55);border:1px solid color-mix(in srgb,var(--rule) 70%,transparent)}
+.hello{padding:clamp(24px,3.5vw,44px);align-self:start}
+.hello .wave{font:italic 22px "Instrument Serif",serif;color:var(--acc);margin:0 0 6px}
+.hello h1{font-size:clamp(38px,4.6vw,62px);letter-spacing:-.01em}
+.hello p.intro{font-size:clamp(17px,1.5vw,19px);max-width:44ch;margin:18px 0 0}
+.hello .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hello .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:16px;font-size:15px}
+.widgets{display:grid;gap:16px;align-content:start}
+.wid{padding:18px 20px}
+.wid h2{font:600 13px "Instrument Sans",sans-serif;color:var(--soft);margin-bottom:10px}
+.now{display:flex;gap:14px;align-items:center}
+.now .dot{width:12px;height:12px;border-radius:50%;background:#3fa86b;box-shadow:0 0 0 5px rgb(63 168 107/.18);flex:none;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 9px rgb(63 168 107/0)}}
+.now strong{display:block;font:24px/1.1 "Instrument Serif",serif}
+.chk{list-style:none;margin:0;padding:0}
+.chk li{display:flex;gap:10px;padding:7px 0;border-top:1px solid var(--rule);font-size:15px}
+.chk li:first-child{border-top:0}
+.chk .b{flex:none;width:18px;height:18px;border-radius:5px;border:1.5px solid var(--acc);display:grid;place-items:center;color:#fff;font-size:12px;margin-top:2px}
+.chk .b.on{background:var(--acc)}
+.icons{display:grid;gap:14px;align-content:start;justify-items:center}
+.ico{display:grid;justify-items:center;gap:6px;width:96px;padding:8px 4px;border-radius:10px;text-decoration:none;color:var(--ivory);font-size:13px;text-align:center;text-shadow:0 1px 2px rgb(0 0 0/.5)}
+.ico:hover,.ico:focus-visible{background:rgb(255 255 255/.12)}
+.ico svg{width:52px;height:44px;filter:drop-shadow(0 4px 6px rgb(0 0 0/.3))}
+@media(max-width:1000px){.desk{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.icons{grid-column:1/-1;grid-template-columns:repeat(5,96px);justify-content:start;order:3}}
+@media(max-width:680px){.desk{grid-template-columns:1fr;padding-top:52px}.icons{grid-template-columns:repeat(auto-fill,minmax(84px,1fr))}.ico{width:auto}}
+</style>
+<main class="desk" id="home" aria-label="Desktop">
+  <section class="card hello" aria-labelledby="hi">
+    <p class="wave" id="greet">Hello there,</p>
+    <h1 id="hi">hi, i'm arpit — a developer who likes figuring things out.</h1>
+    <p class="intro">i build for the web, tinker with ideas, and occasionally fight bugs that were definitely not there five minutes ago.</p>
+    <div class="ctas"><a class="btn pri" href="#projects">Explore my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+    <div class="links"><a href="https://github.com/Arpit0453">github.com/Arpit0453 ↗</a><a href="#resume">Open résumé</a></div>
+  </section>
+
+  <div class="widgets">
+    <section class="card wid" aria-labelledby="now-h">
+      <h2 id="now-h">Now</h2>
+      <div class="now"><span class="dot" aria-hidden="true"></span><div><strong>Software Developer</strong><span class="mono">Rally · OurBus</span></div></div>
+    </section>
+    <style>
+    .bot{display:flex;flex-direction:column;height:400px;overflow:hidden}
+    .bot-h{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--rule)}
+    .bot-h .av{width:32px;height:32px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font:18px "Instrument Serif",serif;flex:none}
+    .bot-h b{display:block;font-size:14px}.bot-h span{font-size:12px;color:var(--soft)}
+    .log{flex:1;overflow-y:auto;padding:14px 14px 6px;display:flex;flex-direction:column;gap:8px;scroll-behavior:smooth}
+    .msg{max-width:86%;padding:9px 13px;border-radius:16px;font-size:14.5px;line-height:1.45;animation:pop .32s cubic-bezier(.2,.9,.3,1.3) both;transform-origin:bottom left}
+    .msg.b{background:var(--side);border:1px solid var(--rule);border-bottom-left-radius:5px;align-self:flex-start}
+    .msg.u{background:var(--acc);color:#fff;border-bottom-right-radius:5px;align-self:flex-end;transform-origin:bottom right}
+    .msg.u a{color:#fff}
+    @keyframes pop{from{opacity:0;transform:scale(.6) translateY(8px)}}
+    .typing{display:flex;gap:4px;padding:12px 14px}.typing i{width:6px;height:6px;border-radius:50%;background:var(--soft);animation:blink 1s infinite}
+    .typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+    @keyframes blink{50%{opacity:.25}}
+    .quick{display:flex;gap:6px;overflow-x:auto;padding:6px 14px;scrollbar-width:none}
+    .quick button{flex:none;border:1px solid var(--rule);background:var(--win);color:var(--ink);border-radius:99px;padding:6px 12px;min-height:34px;font:500 13px "Instrument Sans",sans-serif;cursor:pointer}
+    .quick button:hover{border-color:var(--acc);color:var(--acc)}
+    .ask{display:flex;gap:8px;padding:8px 12px 12px}
+    .ask input{flex:1;border:1px solid var(--rule);background:var(--side);color:var(--ink);border-radius:99px;padding:0 14px;min-height:42px;font:16px "Instrument Sans",sans-serif}
+    .ask input:focus{outline:none;border-color:var(--acc)}
+    .ask button{width:42px;height:42px;border-radius:50%;border:0;background:var(--acc);color:#fff;font-size:18px;cursor:pointer;flex:none}
+    </style>
+    <section class="card bot" aria-labelledby="bot-h">
+      <div class="bot-h"><span class="av" aria-hidden="true">a</span><b id="bot-h">Ask about Arpit</b></div>
+      <div class="log" id="log" aria-live="polite"></div>
+      <div class="quick" id="quick" aria-label="Suggested questions"></div>
+      <form class="ask" id="ask" autocomplete="off"><input id="q" aria-label="Your question" placeholder="Ask anything…" maxlength="200"><button type="submit" aria-label="Send">↑</button></form>
+    </section>
+  </div>
+
+  <nav class="icons" aria-label="Desktop shortcuts">
+    <a class="ico" href="#projects"><svg viewBox="0 0 52 44"><path d="M2 8a4 4 0 0 1 4-4h14l5 5h21a4 4 0 0 1 4 4v25a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z" fill="#e7c9a6"/><path d="M2 15h48v23a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z" fill="#f3dcbf"/></svg>Projects</a>
+    <a class="ico" href="#experience"><svg viewBox="0 0 52 44"><path d="M2 8a4 4 0 0 1 4-4h14l5 5h21a4 4 0 0 1 4 4v25a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z" fill="#e7c9a6"/><path d="M2 15h48v23a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z" fill="#f3dcbf"/></svg>Experience</a>
+    <a class="ico" href="#skills"><svg viewBox="0 0 52 44"><path d="M2 8a4 4 0 0 1 4-4h14l5 5h21a4 4 0 0 1 4 4v25a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z" fill="#e7c9a6"/><path d="M2 15h48v23a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z" fill="#f3dcbf"/></svg>Skills</a>
+    <a class="ico" href="#resume"><svg viewBox="0 0 52 44"><path d="M12 1h20l10 10v32H12z" fill="#fbf8f2"/><path d="M32 1v10h10" fill="#e2d8c8"/><path d="M17 18h20M17 24h20M17 30h14" stroke="#8a2232" stroke-width="2"/></svg>Résumé.pdf</a>
+    <a class="ico" href="#contact"><svg viewBox="0 0 52 44"><rect x="3" y="8" width="46" height="30" rx="4" fill="#fbf8f2"/><path d="M4 10l22 16 22-16" fill="none" stroke="#8a2232" stroke-width="2"/></svg>Say hello</a>
+  </nav>
+</main>
+
+<style>
+.scrim{position:fixed;inset:0;z-index:10;background:rgb(20 6 9/.35);opacity:0;pointer-events:none;transition:opacity .25s}
+.scrim.on{opacity:1;pointer-events:auto}
+.win{position:fixed;z-index:20;left:50%;top:50px;width:min(980px,calc(100vw - 32px));height:calc(100% - 160px);transform:translateX(-50%) scale(.96);opacity:0;visibility:hidden;transition:transform .28s cubic-bezier(.2,.8,.2,1),opacity .2s,visibility 0s .28s;display:flex;flex-direction:column;background:var(--win);border-radius:14px;overflow:hidden;box-shadow:0 40px 90px -30px rgb(0 0 0/.7);border:1px solid color-mix(in srgb,var(--rule) 70%,transparent)}
+.win.open{transform:translateX(-50%) scale(1);opacity:1;visibility:visible;transition:transform .28s cubic-bezier(.2,.8,.2,1),opacity .2s}
+.tb{display:flex;align-items:center;gap:12px;padding:0 14px;height:44px;flex:none;border-bottom:1px solid var(--rule);background:var(--side)}
+.lights{display:flex;gap:8px}
+.lights a,.lights span{width:13px;height:13px;border-radius:50%;display:block}
+.lights a{background:#ec6a5e;position:relative}.lights span:nth-child(2){background:#f4bf4f}.lights span:nth-child(3){background:#61c554}
+.lights a::after{content:"";position:absolute;inset:-15px}
+.tb h2{font:600 14px "Instrument Sans",sans-serif;flex:1;text-align:center;margin-right:60px}
+.body{flex:1;overflow:auto;padding:clamp(20px,3.5vw,40px)}
+.body h3{font-size:clamp(30px,3.4vw,42px);margin-bottom:6px}
+.lead{color:var(--soft);margin:0 0 22px;max-width:52ch}
+@media(max-width:680px){.win{top:32px;width:100vw;height:calc(100% - 32px - 78px);border-radius:0}.tb h2{margin-right:0}}
+</style>
+<div class="scrim" id="scrim"></div>
+
+<style>
+.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.tile{border:1px solid var(--rule);border-radius:12px;padding:16px 18px}
+.tile .mono{display:block;margin-bottom:4px}
+.tile strong{font:22px/1.15 "Instrument Serif",serif;font-weight:400;display:block}
+.tile p{margin:6px 0 0;font-size:15px;color:var(--soft)}
+.tile.wide{grid-column:1/-1;background:var(--accbg);border-color:transparent}
+.tile.wide strong{font-size:clamp(24px,2.6vw,30px)}
+@media(max-width:600px){.about-grid{grid-template-columns:1fr}}
+</style>
+<section class="win" id="w-about" aria-labelledby="t-about" role="dialog">
+  <div class="tb"><div class="lights"><a href="#home" aria-label="Close window"></a><span></span><span></span></div><h2 id="t-about">About — Arpit.txt</h2></div>
+  <div class="body">
+    <h3>About me</h3>
+    <p class="lead">Software developer who likes clean interfaces and finding out why things break.</p>
+    <div class="about-grid">
+      <div class="tile wide"><span class="mono">Today</span><strong>Building and shipping frontend features at Rally · OurBus.</strong></div>
+      <div class="tile"><span class="mono">Education · Aug 2023 – Jun 2026</span><strong>Bachelor of Computer Application</strong><p>Mewar Institute of Management, Vasundhara</p></div>
+      <div class="tile"><span class="mono">Certificate · Aug 2026 · 100 hours</span><strong>Complete Web Development Course</strong><p>Udemy, Hitesh Choudhary · <a href="https://ude.my/UC-d58f2786-17a9-47f5-abf4-1589136a9b72">verify ↗</a></p></div>
+      <div class="tile"><span class="mono">Foundations</span><strong>DSA in C++, OOP, OS, DBMS, networks</strong></div>
+      <div class="tile"><span class="mono">Off screen</span><strong>Football &amp; table tennis</strong><p>Member, college Sports Council</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.job{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(18px,3vw,40px)}
+.job aside{border-right:1px solid var(--rule);padding-right:18px}
+.job aside strong{font:28px/1.1 "Instrument Serif",serif;font-weight:400;display:block;margin:4px 0}
+.steps{list-style:none;margin:18px 0 0;padding:0;position:relative}
+.steps::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1.5px;background:var(--rule)}
+.steps li{position:relative;padding:0 0 14px 22px;font-size:14px}
+.steps li::before{content:"";position:absolute;left:0;top:5px;width:12px;height:12px;border-radius:50%;background:var(--win);border:2px solid var(--acc)}
+.steps li.cur::before{background:var(--acc)}
+.work{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.work li{display:grid;grid-template-columns:38px minmax(0,1fr);gap:14px;align-items:start;padding:14px 16px;border:1px solid var(--rule);border-radius:12px}
+.work .n{width:38px;height:38px;border-radius:10px;background:var(--accbg);color:var(--acc);display:grid;place-items:center;font:20px "Instrument Serif",serif}
+.work b{display:block;font-weight:600}.work span{color:var(--soft);font-size:15px}
+@media(max-width:700px){.job{grid-template-columns:1fr}.job aside{border-right:0;border-bottom:1px solid var(--rule);padding:0 0 14px}}
+</style>
+<section class="win" id="w-experience" aria-labelledby="t-exp" role="dialog">
+  <div class="tb"><div class="lights"><a href="#home" aria-label="Close window"></a><span></span><span></span></div><h2 id="t-exp">Experience</h2></div>
+  <div class="body job">
+    <aside>
+      <span class="mono">Current</span>
+      <strong>Rally · OurBus</strong>
+      <span>Software Developer</span>
+    </aside>
+    <div>
+      <h3 style="margin-bottom:18px">What I do there</h3>
+      <ul class="work">
+        <li><span class="n" aria-hidden="true">→</span><div><b>Migrating ourbus.com</b><span>Contributing to the move from JSP to Next.js.</span></div></li>
+        <li><span class="n" aria-hidden="true">◎</span><div><b>End-to-end ownership</b><span>Owned several features from build to release.</span></div></li>
+        <li><span class="n" aria-hidden="true">+</span><div><b>New features</b><span>Built multiple features for the product.</span></div></li>
+        <li><span class="n" aria-hidden="true">✕</span><div><b>Bug fixes</b><span>Tracked down and fixed issues across the site.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.safari .tb{height:auto;flex-wrap:wrap;padding:8px 14px;gap:8px 12px}
+.tabs{display:flex;gap:4px;flex:1;justify-content:center;flex-wrap:wrap}
+.tabs button{border:1px solid transparent;background:none;color:var(--soft);padding:6px 14px;min-height:36px;border-radius:8px;font:500 14px "Instrument Sans",sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--win);color:var(--ink);border-color:var(--rule)}
+.proj{display:none;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(18px,3vw,36px)}
+.proj.on{display:grid}
+.shot{border:1px solid var(--rule);border-radius:12px;overflow:hidden;background:var(--side);align-self:start}
+.url{display:flex;align-items:center;gap:8px;padding:8px 12px;border-bottom:1px solid var(--rule);font:12.5px "JetBrains Mono",monospace;color:var(--soft)}
+.url span{flex:1;background:var(--win);border-radius:6px;padding:4px 10px;overflow-wrap:anywhere}
+.shot img{display:block;width:100%;height:auto}
+.mock{padding:14px;background:var(--win);font-size:13px}
+.inc{width:100%;border-collapse:collapse}.inc th,.inc td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--rule);font-weight:400}
+.inc th{font-size:12px;color:var(--soft)}.inc td:first-child{font-family:"JetBrains Mono",monospace;font-size:12px;overflow-wrap:anywhere}
+.sev{border:1px solid var(--rule);border-radius:99px;padding:1px 8px;font-size:12px;white-space:nowrap}.sev.hi{color:var(--acc);border-color:var(--acc);background:var(--accbg)}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.cal span{border-radius:6px;background:var(--side);min-height:42px;padding:4px 6px;color:var(--soft);font-size:12px}
+.cal span.h{min-height:auto;background:none;text-align:center;font-weight:600;color:var(--ink)}
+.cal span i{display:block;font-style:normal;color:var(--acc);font-size:11px;line-height:1.2;overflow-wrap:anywhere}
+.cal span.t{outline:1.5px solid var(--acc)}
+.info h3{margin-bottom:4px}.info .tag{color:var(--acc);font:italic 19px "Instrument Serif",serif;margin:0 0 14px}
+.info ul{margin:0 0 16px;padding-left:1.1em}.info li{margin-bottom:6px;font-size:15px}.info li::marker{color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px;padding:0;list-style:none}
+.chips li{font:12px "JetBrains Mono",monospace;padding:4px 10px;border-radius:99px;background:var(--side);border:1px solid var(--rule)}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+@media(max-width:820px){.proj.on{grid-template-columns:1fr}}
+@media(max-width:520px){.inc .env{display:none}}
+</style>
+<section class="win safari" id="w-projects" aria-labelledby="t-proj" role="dialog">
+  <div class="tb">
+    <div class="lights"><a href="#home" aria-label="Close window"></a><span></span><span></span></div>
+    <div class="tabs" role="tablist" aria-label="Projects">
+      <button role="tab" aria-selected="true" aria-controls="p-dp" id="tab-dp">DebugPilot</button>
+      <button role="tab" aria-selected="false" aria-controls="p-ln" id="tab-ln">Lumina Notes</button>
+    </div>
+    <h2 id="t-proj" class="mono" style="flex:none;margin:0;text-align:right">Projects</h2>
+  </div>
+  <div class="body">
+    <article class="proj on" id="p-dp" role="tabpanel" aria-labelledby="tab-dp">
+      <div class="shot">
+        <div class="url"><span>doctordebug-rho.vercel.app/dashboard</span></div>
+        <div class="mock" data-shot="debugpilot">
+          <p class="mono" style="margin:0 0 8px">Incidents · sample project</p>
+          <table class="inc"><thead><tr><th>Error</th><th>Route</th><th class="env">Env</th><th>Severity</th></tr></thead><tbody>
+            <tr><td>TypeError: cannot read 'id'</td><td>/api/orders</td><td class="env">prod</td><td><span class="sev hi">high</span></td></tr>
+            <tr><td>Duplicate key error</td><td>/api/users</td><td class="env">staging</td><td><span class="sev">medium</span></td></tr>
+            <tr><td>Request timeout</td><td>/api/report</td><td class="env">prod</td><td><span class="sev">low</span></td></tr>
+          </tbody></table>
+        </div>
+      </div>
+      <div class="info">
+        <h3>DebugPilot / DebugDoctor</h3>
+        <p class="tag">Debugging SDK + dashboard</p>
+        <ul>
+          <li>npm SDK, REST APIs and a developer dashboard.</li>
+          <li>Captures errors, logs, stack traces, severity, route and environment.</li>
+          <li>Incident tracking per project, with detailed error views.</li>
+          <li>API-key setup, so integration takes minutes.</li>
+        </ul>
+        <ul class="chips" aria-label="Built with"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Tailwind</li><li>npm</li></ul>
+        <div class="acts"><a class="btn pri" href="https://doctordebug-rho.vercel.app">Open live app ↗</a><a class="btn" href="https://github.com/TiwariHarshita/doctorDebug">Code ↗</a></div>
+      </div>
+    </article>
+    <article class="proj" id="p-ln" role="tabpanel" aria-labelledby="tab-ln">
+      <div class="shot">
+        <div class="url"><span>lumini-notes.vercel.app</span></div>
+        <div class="mock" data-shot="lumina">
+          <div class="cal" aria-hidden="true">
+            <span class="h">M</span><span class="h">T</span><span class="h">W</span><span class="h">T</span><span class="h">F</span><span class="h">S</span><span class="h">S</span>
+            <span>1</span><span>2<i>Lab viva</i></span><span>3</span><span>4</span><span>5<i>Sprint notes</i></span><span>6</span><span>7</span>
+            <span>8</span><span class="t">9<i>Focus 50m</i></span><span>10</span><span>11<i>Mock test</i></span><span>12</span><span>13</span><span>14</span>
+          </div>
+        </div>
+      </div>
+      <div class="info">
+        <h3>Lumina Notes</h3>
+        <p class="tag">Notes + planner, animated</p>
+        <ul>
+          <li>Notes, dated events, daily tasks and a focus timer.</li>
+          <li>Passwordless sign-in with Supabase Auth.</li>
+          <li>Per-user data secured by PostgreSQL Row Level Security.</li>
+          <li>Calendar, search, autosave and smooth page transitions.</li>
+        </ul>
+        <ul class="chips" aria-label="Built with"><li>React</li><li>Vite</li><li>Supabase</li><li>PostgreSQL</li><li>Framer Motion</li></ul>
+        <div class="acts"><a class="btn pri" href="https://lumini-notes.vercel.app">Open live app ↗</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+.prefs{display:grid;grid-template-columns:200px minmax(0,1fr);height:100%}
+.prefs .list{background:var(--side);border-right:1px solid var(--rule);padding:12px;display:grid;gap:2px;align-content:start}
+.prefs .list button{text-align:left;border:0;background:none;color:var(--ink);font:500 15px "Instrument Sans",sans-serif;padding:10px 12px;min-height:44px;border-radius:8px;cursor:pointer}
+.prefs .list button[aria-selected=true]{background:var(--acc);color:#fff}
+.prefs .pane{padding:clamp(20px,3.5vw,40px);overflow:auto}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.pills span{padding:10px 16px;border-radius:12px;border:1px solid var(--rule);font-size:16px;background:var(--win)}
+@media(max-width:600px){.prefs{grid-template-columns:1fr;grid-template-rows:auto 1fr}.prefs .list{grid-auto-flow:column;overflow-x:auto;border-right:0;border-bottom:1px solid var(--rule)}.prefs .list button{white-space:nowrap}}
+</style>
+<section class="win" id="w-skills" aria-labelledby="t-sk" role="dialog">
+  <div class="tb"><div class="lights"><a href="#home" aria-label="Close window"></a><span></span><span></span></div><h2 id="t-sk">Skills</h2></div>
+  <div class="prefs" style="flex:1;min-height:0">
+    <div class="list" role="tablist" aria-label="Skill groups" id="sk-list"></div>
+    <div class="pane" role="tabpanel" id="sk-pane"></div>
+  </div>
+</section>
+
+<style>
+.mail .row{display:flex;gap:10px;align-items:center;border-bottom:1px solid var(--rule);padding:10px 0;flex-wrap:wrap}
+.mail .row label,.mail .row span.k{width:70px;color:var(--soft);font-size:14px}
+.mail input,.mail textarea{flex:1;border:0;background:transparent;color:var(--ink);font:16px "Instrument Sans",sans-serif;padding:8px 0;min-height:44px}
+.mail textarea{width:100%;min-height:180px;resize:vertical;border-bottom:1px solid var(--rule)}
+.mail input:focus,.mail textarea:focus{outline:none;box-shadow:0 2px 0 var(--acc)}
+.mail .foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:16px}
+.side-links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:22px;font-size:15px}
+</style>
+<section class="win" id="w-contact" aria-labelledby="t-ct" role="dialog">
+  <div class="tb"><div class="lights"><a href="#home" aria-label="Close window"></a><span></span><span></span></div><h2 id="t-ct">New message</h2></div>
+  <div class="body">
+    <form class="mail" id="mail" novalidate>
+      <div class="row"><span class="k">To</span><strong>arpitkhatri045@gmail.com</strong><button class="btn" type="button" id="copy" style="min-height:36px;margin-left:auto">Copy</button></div>
+      <div class="row"><label for="m-sub">Subject</label><input id="m-sub" value="Hi Arpit" autocomplete="off"></div>
+      <textarea id="m-body" aria-label="Message" placeholder="Write a note — a role, a project or a question."></textarea>
+      <div class="foot"><span class="mono" id="m-note">Opens in your email app.</span><button class="btn pri" type="submit">Send ↗</button></div>
+    </form>
+    <div class="side-links"><span>Phone: +91 92896 73074</span><a href="https://github.com/Arpit0453">GitHub ↗</a></div>
+  </div>
+</section>
+
+<style>
+.paper{max-width:720px;margin:0 auto;background:#fff;color:#1d1a17;padding:clamp(22px,4vw,48px);box-shadow:0 10px 30px -12px rgb(0 0 0/.3);border-radius:4px;font-size:14.5px}
+.viewer{background:var(--side)}
+.paper h3{font-size:34px}
+.paper h4{font:600 12.5px "Instrument Sans",sans-serif;color:#8a2232;border-bottom:1px solid #e2d8c8;padding-bottom:3px;margin:18px 0 6px}
+.paper p{margin:0 0 5px}.paper ul{margin:2px 0 8px;padding-left:1.1em}
+.paper .rw{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+</style>
+<section class="win" id="w-resume" aria-labelledby="t-rs" role="dialog">
+  <div class="tb"><div class="lights"><a href="#home" aria-label="Close window"></a><span></span><span></span></div><h2 id="t-rs">Résumé.pdf — Preview</h2></div>
+  <div class="body viewer">
+    <div class="paper">
+      <h3>Arpit Khatri</h3>
+      <p>arpitkhatri045@gmail.com · +91 92896 73074 · github.com/Arpit0453</p>
+      <h4>Experience</h4>
+      <div class="rw"><strong>Software Developer, Rally · OurBus</strong><span>Internship, extended</span></div>
+      <ul><li>Contributing to the ourbus.com migration from JSP to Next.js.</li><li>Built multiple features and fixed bugs; owned several features end to end.</li></ul>
+      <h4>Education</h4>
+      <div class="rw"><strong>BCA, Mewar Institute of Management</strong><span>Aug 2023 – Jun 2026</span></div>
+      <p>Coursework: DSA, OOP, operating systems, DBMS, computer networks.</p>
+      <h4>Skills</h4>
+      <p>C++, JavaScript · React.js, Next.js, Tailwind CSS, HTML5, CSS3 · Node.js, Express.js, REST APIs, Socket.io, auth · MongoDB · Git, GitHub, Docker, npm · Azure, CleverTap · Claude extension, Claude Skills</p>
+      <h4>Projects</h4>
+      <div class="rw"><strong>DebugPilot / DebugDoctor</strong><a href="https://github.com/TiwariHarshita/doctorDebug">GitHub ↗</a></div>
+      <ul><li>Debugging SDK, REST APIs and dashboard with incident tracking.</li></ul>
+      <div class="rw"><strong>Lumina Notes</strong><a href="https://lumini-notes.vercel.app">Live ↗</a></div>
+      <ul><li>Notes and planner app with Supabase Auth and Row Level Security.</li></ul>
+      <h4>Certificate &amp; community</h4>
+      <p>Complete Web Development Course, Udemy (Aug 2026, 100 h) · Sports Council member, football and table tennis.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.dock{position:fixed;z-index:25;bottom:10px;left:50%;transform:translateX(-50%);display:flex;align-items:flex-end;gap:6px;padding:7px 9px;border-radius:20px;background:color-mix(in srgb,var(--win) 70%,transparent);backdrop-filter:blur(16px);border:1px solid rgb(255 255 255/.25);max-width:calc(100vw - 16px);overflow-x:auto}
+.dock a{position:relative;display:grid;place-items:center;width:50px;height:50px;border-radius:13px;flex:none;text-decoration:none;transition:transform .18s cubic-bezier(.2,.8,.2,1);transform-origin:bottom}
+.dock a:hover,.dock a:focus-visible{transform:scale(1.22) translateY(-4px)}
+.dock a svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dock a::after{content:attr(data-l);position:absolute;bottom:62px;left:50%;transform:translateX(-50%);background:var(--win);color:var(--ink);font-size:12px;padding:3px 8px;border-radius:6px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s}
+.dock a:hover::after,.dock a:focus-visible::after{opacity:1}
+.dock a.act::before{content:"";position:absolute;bottom:-5px;width:4px;height:4px;border-radius:50%;background:var(--ink)}
+.dock .sep{width:1px;height:40px;background:rgb(255 255 255/.35);margin:0 3px;align-self:center;flex:none}
+@media(max-width:680px){.dock a{width:44px;height:44px}.dock a:hover{transform:none}}
+</style>
+<nav class="dock" aria-label="Dock">
+  <a href="#home" data-l="Desktop" aria-label="Desktop" style="background:#3b3631"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></a>
+  <a href="#about" data-l="About" aria-label="About" style="background:#b9785a"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></a>
+  <a href="#experience" data-l="Experience" aria-label="Experience" style="background:#2f5d50"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></a>
+  <a href="#projects" data-l="Projects" aria-label="Projects" style="background:#8a2232"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></a>
+  <a href="#skills" data-l="Skills" aria-label="Skills" style="background:#4a5a7a"><svg viewBox="0 0 24 24"><path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></svg></a>
+  <a href="#contact" data-l="Mail" aria-label="Contact" style="background:#c9953c"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+  <span class="sep" aria-hidden="true"></span>
+  <a href="#resume" data-l="Résumé" aria-label="Résumé" style="background:#e8e0d2"><svg viewBox="0 0 24 24" style="stroke:#8a2232"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7"/></svg></a>
+  <a href="https://github.com/Arpit0453" data-l="GitHub ↗" aria-label="GitHub (opens in new tab)" style="background:#1d1a17"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 8.5v7M18 10.5c0 4-6 3-11.2 6"/></svg></a>
+</nav>
+
+<script>
+{
+  const views = ['about','experience','projects','skills','contact','resume'];
+  const scrim = document.getElementById('scrim');
+  const show = () => {
+    const v = location.hash.slice(1);
+    const open = views.includes(v) ? v : null;
+    views.forEach(n => { const w = document.getElementById('w-' + n); w.classList.toggle('open', n === open); w.setAttribute('aria-hidden', n === open ? 'false' : 'true'); });
+    scrim.classList.toggle('on', !!open);
+    document.querySelectorAll('.dock a').forEach(a => a.classList.toggle('act', a.getAttribute('href') === '#' + (open || 'home')));
+    if (open) { const w = document.getElementById('w-' + open); const f = w.querySelector('.lights a'); if (f) f.focus({preventScroll:true}); }
+  };
+  window.addEventListener('hashchange', show); show();
+  scrim.addEventListener('click', () => { location.hash = 'home'; });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && views.includes(location.hash.slice(1))) location.hash = 'home'; });
+
+  const clock = document.getElementById('clock');
+  const tick = () => { const d = new Date(); clock.textContent = d.toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'}) + '  ' + d.toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'}); };
+  tick(); setInterval(tick, 15000);
+  const h = new Date().getHours();
+  document.getElementById('greet').textContent = h < 5 ? 'Hello, night owl,' : h < 12 ? 'Good morning,' : h < 18 ? 'Good afternoon,' : h < 22 ? 'Good evening,' : 'Hello, night owl,';
+
+  const tabs = document.querySelectorAll('.tabs [role=tab]');
+  tabs.forEach(t => t.addEventListener('click', () => {
+    tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); document.getElementById(x.getAttribute('aria-controls')).classList.toggle('on', on); });
+  }));
+
+  const groups = [
+    ['Frontend', ['React.js','Next.js','Tailwind CSS','HTML5','CSS3','Responsive design']],
+    ['Backend', ['Node.js','Express.js','REST APIs','Socket.io','Middleware','Authentication']],
+    ['Languages', ['JavaScript','C++']],
+    ['Databases', ['MongoDB','CRUD operations','Database design']],
+    ['Tools', ['Git','GitHub','Docker','VS Code','npm']],
+    ['Cloud & platforms', ['Azure','CleverTap']],
+    ['AI tools', ['Claude extension','Claude Skills']],
+    ['Foundations', ['Data structures & algorithms','OOP','Operating systems','DBMS','Computer networks']]
+  ];
+  const list = document.getElementById('sk-list'), pane = document.getElementById('sk-pane');
+  const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  list.innerHTML = groups.map((g,i) => `<button role="tab" aria-selected="${i===0}" data-i="${i}">${esc(g[0])}</button>`).join('');
+  const pick = i => {
+    list.querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.i == i));
+    pane.innerHTML = `<h3>${esc(groups[i][0])}</h3><div class="pills">${groups[i][1].map(s => `<span>${esc(s)}</span>`).join('')}</div>`;
+  };
+  list.addEventListener('click', e => { const b = e.target.closest('button'); if (b) pick(+b.dataset.i); });
+  pick(0);
+
+  const email = 'arpitkhatri045@gmail.com';
+  const copy = document.getElementById('copy');
+  copy.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(email); copy.textContent = 'Copied'; } catch (err) { copy.textContent = 'Select to copy'; }
+    setTimeout(() => { copy.textContent = 'Copy'; }, 2000);
+  });
+  document.getElementById('mail').addEventListener('submit', e => {
+    e.preventDefault();
+    const s = encodeURIComponent(document.getElementById('m-sub').value), b = encodeURIComponent(document.getElementById('m-body').value);
+    window.location.href = `mailto:${email}?subject=${s}&body=${b}`;
+    document.getElementById('m-note').textContent = "If no email app opened, write to " + email + ".";
+  });
+}
+{
+  const log = document.getElementById('log'), quick = document.getElementById('quick'), form = document.getElementById('ask'), q = document.getElementById('q');
+  const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const A = [
+    [/(jsp|next|migrat)/, "At Rally · OurBus, Arpit is contributing to migrating ourbus.com from JSP to Next.js."],
+    [/(experience|work|job|intern|rally|ourbus|company|current|role|doing now)/, "Arpit is a software developer at Rally · OurBus. After completing a 3-month internship, he continues there. He builds features, fixes bugs, owns features end to end and is helping migrate ourbus.com from JSP to Next.js. <a href='#experience'>Open Experience</a>"],
+    [/(debug|doctor|pilot|sdk|error|incident)/, "DebugPilot / DebugDoctor is a debugging SDK and dashboard. An npm SDK sends errors, logs, stack traces, severity and route to REST APIs, and a dashboard tracks incidents per project. Built with React, Node.js, Express and MongoDB. <a href='https://doctordebug-rho.vercel.app'>Live app ↗</a>"],
+    [/(lumina|lumini|note|planner|calendar|supabase)/, "Lumina Notes is a notes and planner app: notes, dated events, daily tasks and a focus timer. It uses passwordless Supabase sign-in and PostgreSQL Row Level Security. <a href='https://lumini-notes.vercel.app'>Live app ↗</a>"],
+    [/(project|built|build|portfolio|\bapps?\b)/, "Two main projects: DebugPilot, a debugging SDK and dashboard, and Lumina Notes, a notes and planner app. <a href='#projects'>See projects</a>"],
+    [/(frontend|react|tailwind|html|css|ui)/, "Frontend: React.js, Next.js, Tailwind CSS, HTML5, CSS3 and responsive design."],
+    [/(backend|node|express|api|socket|auth)/, "Backend: Node.js, Express.js, REST APIs, Socket.io, middleware and authentication."],
+    [/(database|mongo|sql|db)/, "Databases: MongoDB, CRUD operations and database design. He has also used PostgreSQL through Supabase in Lumina Notes."],
+    [/(tool|git\b|docker|npm|vs ?code|azure|clever|cloud|claude|\bai\b)/, "Tools: Git, GitHub, Docker, VS Code and npm. He has worked on Azure, is familiar with CleverTap, and uses the Claude extension and Claude Skills."],
+    [/(skill|stack|tech|language|know|c\+\+|javascript|dsa|algorithm)/, "Languages: C++ and JavaScript. Frontend: React, Next.js, Tailwind. Backend: Node.js, Express, REST APIs, Socket.io. Database: MongoDB. Strong in data structures and algorithms. <a href='#skills'>Open Skills</a>"],
+    [/(educat|degree|college|bca|study|studied|graduat|university|mewar)/, "Arpit has a Bachelor of Computer Application from Mewar Institute of Management, Vasundhara (Aug 2023 – Jun 2026). Coursework included DSA, OOP, operating systems, DBMS and computer networks."],
+    [/(certif|udemy|course|hitesh)/, "He completed the Complete Web Development Course on Udemy by Hitesh Choudhary, 100 hours, in August 2026. <a href='https://ude.my/UC-d58f2786-17a9-47f5-abf4-1589136a9b72'>Verify ↗</a>"],
+    [/(github|code|repo)/, "His GitHub is <a href='https://github.com/Arpit0453'>github.com/Arpit0453 ↗</a>"],
+    [/(contact|email|mail|phone|reach|hire|call|number)/, "Email arpitkhatri045@gmail.com or call +91 92896 73074. <a href='#contact'>Write a message</a>"],
+    [/(sport|hobb|football|table tennis|free time|fun)/, "Outside code, Arpit plays football and table tennis and was a member of his college Sports Council."],
+    [/(where|location|live|based|city|india)/, "He studied in Vasundhara, India."],
+    [/(resume|cv)/, "You can read the full résumé here: <a href='#resume'>Open résumé</a>"],
+    [/(who|about|yourself|arpit|introduce)/, "Arpit Khatri is a software developer at Rally · OurBus and a BCA graduate (2026). He builds web apps and developer tools with React, Next.js and Node.js."],
+    [/\b(hi|hello|hey|hii+|namaste|yo)\b/, "Hello! Ask me about Arpit's work, projects, skills or education."],
+    [/(thank|thx|great|cool|nice)/, "Happy to help! Anything else you'd like to know?"]
+  ];
+  const chips = ['Experience','Projects','Skills','Education','Certificate','Contact'];
+  const add = (html, who, cls = '') => { const d = document.createElement('div'); d.className = 'msg ' + who + ' ' + cls; d.innerHTML = html; log.appendChild(d); log.scrollTop = log.scrollHeight; return d; };
+  const typing = () => { const t = document.createElement('div'); t.className = 'msg b typing'; t.innerHTML = '<i></i><i></i><i></i>'; log.appendChild(t); log.scrollTop = log.scrollHeight; return t; };
+  const reply = (html, wait = 650) => new Promise(r => { const t = typing(); setTimeout(() => { t.remove(); add(html, 'b'); r(); }, wait); });
+  const answer = text => {
+    const s = text.toLowerCase();
+    const hit = A.find(([re]) => re.test(s));
+    return hit ? hit[1] : "I only know what's in Arpit's résumé. Try asking about his experience, projects, skills, education or how to contact him.";
+  };
+  const ask = text => { text = text.trim(); if (!text) return; add(esc(text), 'u'); reply(answer(text), 500 + Math.min(text.length * 12, 600)); };
+  quick.innerHTML = chips.map(c => `<button type="button">${c}</button>`).join('');
+  quick.addEventListener('click', e => { const b = e.target.closest('button'); if (b) ask(b.textContent); });
+  form.addEventListener('submit', e => { e.preventDefault(); ask(q.value); q.value = ''; });
+  setTimeout(() => { add('Hi!', 'b', 'hi'); reply("What would you like to know about me?", 900); }, 700);
+}
+</script>
+</body>
+</html>
